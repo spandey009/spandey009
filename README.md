@@ -13,10 +13,6 @@ Computer Science Undergraduate • Learning DSA • Full Stack Developer • Exp
   />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=spandey009&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/spandey009?style=for-the-badge"/>
-</p>
 
 ---
 
@@ -51,11 +47,7 @@ philosophy:
 
 ---
 
-# 📈 Contribution Activity
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=spandey009&theme=react-dark&hide_border=true&area=true"/>
-</p>
 
 ---
 
