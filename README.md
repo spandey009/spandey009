@@ -1,4 +1,3 @@
-````md
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:00c6ff,100:7f00ff&text=Saurabh%20Pandey&fontSize=55&fontColor=ffffff&animation=fadeIn"/>
 
 <h1 align="center">Hi 👋, I'm Saurabh Pandey</h1>
@@ -42,7 +41,7 @@ philosophy:
 # ⚙️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,bootstrap,nodejs,express,mongodb,mysql,git,github,vscode,react&perline=7" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,bootstrap,nodejs,express,mongodb,mysql,git,github,vscode,react&perline=7"/>
 </p>
 
 ---
@@ -65,17 +64,6 @@ philosophy:
 
 ---
 
-```cpp
-while (alive) {
-    learn();
-    build();
-    improve();
-}
-```
-
----
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f00ff,100:00c6ff&height=120&section=footer"/>
 </p>
-````
