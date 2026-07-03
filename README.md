@@ -1,3 +1,4 @@
+````md
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:00c6ff,100:7f00ff&text=Saurabh%20Pandey&fontSize=55&fontColor=ffffff&animation=fadeIn"/>
 
 <h1 align="center">Hi 👋, I'm Saurabh Pandey</h1>
@@ -12,7 +13,6 @@ Computer Science Undergraduate • Learning DSA • Full Stack Developer • Exp
     alt="Typing SVG"
   />
 </p>
-
 
 ---
 
@@ -42,52 +42,7 @@ philosophy:
 # ⚙️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,bootstrap,nodejs,express,mongodb,mysql,git,github,vscode,react&perline=7"/>
-</p>
-
----
-
-
-
----
-
-
----
-
-# 🌱 Current Mindset
-
-```cpp
-class Saurabh {
-public:
-    void life() {
-        while(true) {
-            learn();
-            code();
-            build();
-            improve();
-        }
-    }
-};
-```
-
----
-
-# 💻 Coding Profiles
-
-<p align="center">
-
-<a href="https://leetcode.com/u/spandey_09/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/profile/spandey009">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://www.codechef.com/users/spandey_009">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,bootstrap,nodejs,express,mongodb,mysql,git,github,vscode,react&perline=7" />
 </p>
 
 ---
@@ -95,31 +50,32 @@ public:
 # 🤝 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/saurabhpandeyabesgzb/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 
-<a href="https://www.linkedin.com/in/saurabhpandeyabesgzb/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+  <a href="mailto:saurabhpandey0040@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 
-<a href="mailto:saurabhpandey0040@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/spandey009">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <a href="https://github.com/spandey009">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-<p align="center">
-  
-    while(alive) { learn(); build(); improve(); 
-
-</p>
+```cpp
+while (alive) {
+    learn();
+    build();
+    improve();
+}
+```
 
 ---
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f00ff,100:00c6ff&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f00ff,100:00c6ff&height=120&section=footer"/>
 </p>
+````
