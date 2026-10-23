@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-label="A terminal window with a handwritten sticky note reading: Consistency over intensity. Learn deeply, build thoughtfully, and improve every day.">
+<title>Philosophy desk note</title><style>
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.bl{animation:bl 1.1s steps(1) infinite}
+@keyframes bl{0%,50%{opacity:1}51%,100%{opacity:0}}
+.st{animation:st 3s ease-in-out infinite}
+@keyframes st{0%{opacity:0;transform:translateY(4px)}50%{opacity:.6}100%{opacity:0;transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.tw,.bl,.st{animation:none}}
+</style>
+<defs><linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e2a"/><stop offset="1" stop-color="#1a0f38"/></linearGradient>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2ee6d6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".5"/></filter></defs>
+<rect width="1000" height="250" rx="14" fill="url(#d)"/>
+<rect x="30" y="28" width="940" height="196" rx="10" fill="#050818" stroke="url(#e)" stroke-width="1.5"/>
+<path d="M30 38 a10 10 0 0 1 10 -10 h920 a10 10 0 0 1 10 10 v20 h-940z" fill="#0f1536"/>
+<circle cx="54" cy="43" r="5" fill="#ff5f57"/><circle cx="72" cy="43" r="5" fill="#febc2e"/><circle cx="90" cy="43" r="5" fill="#28c840"/>
+<text x="500" y="47" font-family="Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="12" fill="#64748b" text-anchor="middle">philosophy.txt</text>
+<g font-family="Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="16">
+<text x="56" y="96"><tspan fill="#2ee6d6">~/saurabh</tspan><tspan fill="#a78bfa"> $</tspan><tspan fill="#e2e8f0"> cat philosophy.txt</tspan></text>
+<text x="56" y="128" fill="#475569">reading note...</text>
+<text x="56" y="160"><tspan fill="#2ee6d6">~/saurabh</tspan><tspan fill="#a78bfa"> $</tspan></text>
+<rect class="bl" x="170" y="147" width="9" height="16" fill="#2ee6d6"/></g>
+<g transform="rotate(-2.5 640 130)" filter="url(#sh)">
+<rect x="440" y="62" width="440" height="152" fill="#ffcf70"/><rect x="440" y="62" width="440" height="14" fill="#ffbb4d"/>
+<rect x="610" y="48" width="100" height="26" fill="#fff" opacity=".35" transform="rotate(-3 660 60)"/>
+<text x="466" y="116" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Marker Felt','Comic Sans MS',cursive" font-size="25" font-weight="700" fill="#3b2a12" textLength="380" lengthAdjust="spacingAndGlyphs">Consistency over intensity.</text>
+<text x="466" y="154" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Marker Felt','Comic Sans MS',cursive" font-size="22" fill="#4a3516" textLength="370" lengthAdjust="spacingAndGlyphs">Learn deeply, build thoughtfully,</text>
+<text x="466" y="188" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Marker Felt','Comic Sans MS',cursive" font-size="22" fill="#4a3516" textLength="250" lengthAdjust="spacingAndGlyphs">and improve every day.</text>
+<path d="M466 124 q90 8 180 0" stroke="#e040a0" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".75"/></g>
+</svg>

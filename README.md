@@ -1,69 +1,84 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:00c6ff,100:7f00ff&text=Saurabh%20Pandey&fontSize=55&fontColor=ffffff&animation=fadeIn"/>
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Saurabh Pandey</h1>
+<img src="assets/hero.svg" alt="Illustrated night-time developer workspace with a city skyline. Saurabh Pandey, Computer Science Undergraduate." width="100%">
 
-<h3 align="center">
-Computer Science Undergraduate • Learning DSA • Full Stack Developer • Exploring AI & Machine Learning
-</h3>
+</div>
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=1000&lines=Welcome+to+my+GitHub+Universe!+🚀;Computer+Science+Undergraduate+🎓;Learning+Data+Structures+%26+Algorithms+📚;Learning+Full+Stack+Development+⚙️;Exploring+Artificial+Intelligence+%26+Machine+Learning+🤖;Open+Source+Enthusiast+💻;Always+Learning+Something+New+✨"
-    alt="Typing SVG"
-  />
-</p>
+<br>
 
----
+<img src="assets/label-profile.svg" alt="Profile" width="100%">
 
-# 👨‍💻 About Me
+<table>
+<tr>
+<td width="46%" valign="middle">
+<img src="assets/workspace.svg" alt="A monitor showing a code snippet describing Saurabh: CS undergraduate who loves DSA, Full Stack and AI/ML" width="100%">
+</td>
+<td width="54%" valign="top">
 
-<img align="right" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+### Hi, I'm Saurabh
 
-```yaml
-name: Saurabh Pandey
+I'm a Computer Science undergraduate who enjoys turning ideas into working software. I'm working toward becoming a skilled software developer, one steady step at a time.
 
-role: Computer Science Undergraduate
+<br>
 
-currently_learning:
-  - Data Structures & Algorithms
-  - Full Stack Development
-  - Artificial Intelligence & Machine Learning
+<code>role</code>&nbsp; Computer Science Undergraduate<br>
+<code>interests</code>&nbsp; Data Structures & Algorithms<br>
+<code>&nbsp;</code>&nbsp; Full Stack Development<br>
+<code>&nbsp;</code>&nbsp; Artificial Intelligence & Machine Learning<br>
+<code>goal</code>&nbsp; Become a Skilled Software Developer<br>
+<code>github</code>&nbsp; <a href="https://github.com/spandey009">@spandey009</a>
 
-long_term_goal:
-  - Become a Skilled Software Developer
+</td>
+</tr>
+</table>
 
-philosophy:
-  "Consistency over intensity. Learn deeply, build thoughtfully, and improve every day."
-```
+<br>
 
----
+<img src="assets/label-stack.svg" alt="Technology dashboard" width="100%">
 
-# ⚙️ Tech Stack
+<table>
+<tr>
+<td colspan="3" width="50%" valign="top">
+<img src="assets/panel-languages.svg" alt="Languages" width="100%"><br>
+<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,js&theme=dark" alt="C, C++, Java, JavaScript"></p>
+</td>
+<td colspan="3" width="50%" valign="top">
+<img src="assets/panel-frontend.svg" alt="Frontend" width="100%"><br>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,bootstrap,react&theme=dark" alt="HTML, CSS, Bootstrap, React"></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="33%" valign="top">
+<img src="assets/panel-backend.svg" alt="Backend" width="100%"><br>
+<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express.js"></p>
+</td>
+<td colspan="2" width="33%" valign="top">
+<img src="assets/panel-databases.svg" alt="Databases" width="100%"><br>
+<p align="center"><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB, MySQL"></p>
+</td>
+<td colspan="2" width="34%" valign="top">
+<img src="assets/panel-tools.svg" alt="Developer tools" width="100%"><br>
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code"></p>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,bootstrap,nodejs,express,mongodb,mysql,git,github,vscode,react&perline=7"/>
-</p>
+<br>
 
----
+<img src="assets/label-philosophy.svg" alt="On my desk" width="100%">
 
-# 🤝 Connect With Me
+<img src="assets/philosophy.svg" alt="Terminal window with a handwritten sticky note: Consistency over intensity. Learn deeply, build thoughtfully, and improve every day." width="100%">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/saurabhpandeyabesgzb/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+<br>
 
-  <a href="mailto:saurabhpandey0040@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<img src="assets/label-contact.svg" alt="Get in touch" width="100%">
 
-  <a href="https://github.com/spandey009">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://www.linkedin.com/in/saurabhpandeyabesgzb/"><img src="assets/contact-linkedin.svg" alt="LinkedIn: saurabhpandeyabesgzb" width="100%"></a></td>
+<td align="center" width="34%"><a href="mailto:saurabhpandey0040@gmail.com"><img src="assets/contact-gmail.svg" alt="Gmail: saurabhpandey0040@gmail.com" width="100%"></a></td>
+<td align="center" width="33%"><a href="https://github.com/spandey009"><img src="assets/contact-github.svg" alt="GitHub: spandey009" width="100%"></a></td>
+</tr>
+</table>
 
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f00ff,100:00c6ff&height=120&section=footer"/>
-</p>
+<img src="assets/footer.svg" alt="Night city skyline footer. spandey009, Saurabh Pandey." width="100%">
